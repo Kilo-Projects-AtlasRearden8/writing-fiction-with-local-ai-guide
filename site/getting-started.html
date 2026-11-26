@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Getting Started with Local AI — Writing Fiction with Local AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrapper">
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="site-title"><a href="index.html">Writing Fiction with Local AI</a></h1>
+      <p class="subtitle">A beginner-friendly manual for writing fiction with AI that runs on your own computer.</p>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="getting-started.html">Getting Started</a>
+        <a href="brainstorming.html">Brainstorming</a>
+        <a href="character-sheets.html">Character Sheets</a>
+        <a href="scene-drafting.html">Scene Drafting</a>
+        <a href="keeping-your-voice.html">Keeping Your Voice</a>
+        <a href="worksheet.html">Printable Worksheet</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Getting Started with Local AI for Fiction Writing</h1>
+    <p class="lead">Welcome. This guide walks you through writing fiction with AI that runs on your own computer — no cloud account, no monthly subscription, and nothing leaves your machine unless you choose to share it.</p>
+    <p>Written in plain English, step by step, by Dylan Asdale, founder of Asdale Dynamics, LLC.</p>
+
+    <h2>What "local AI" means</h2>
+    <p>Most AI tools you see advertised run on someone else's servers. When you type into them, your words travel over the internet to a company's computer, get processed, and come back as an answer.</p>
+    <p>Local AI is different. The model — the program that understands and generates text — lives on your own computer. You download it once, then run it whenever you like, offline if you want. Your story ideas, characters, and drafts stay on your machine.</p>
+    <p>This is a good fit for fiction writers because:</p>
+    <ul>
+      <li>Your unpublished work stays private.</li>
+      <li>There are no per-word fees or usage limits.</li>
+      <li>You can use it at 2 a.m. with no internet connection.</li>
+    </ul>
+
+    <h2>What you need</h2>
+    <ul>
+      <li>A computer (Windows, Mac, or Linux)</li>
+      <li>Enough free disk space (a small model is about 2–5 GB; a larger one can be 10 GB or more)</li>
+      <li>About 15–30 minutes for your first setup</li>
+      <li>No coding experience</li>
+    </ul>
+
+    <h2>Step 1: Pick a tool to run local AI</h2>
+    <p>You need a "runner" — a program that downloads and executes the AI model. Beginner-friendly options include:</p>
+    <ul>
+      <li><strong>Ollama</strong> — simple command-line and desktop app; great for beginners (ollama.com)</li>
+      <li><strong>LM Studio</strong> — graphical desktop app with a chat interface (lmstudio.ai)</li>
+      <li><strong>KoboldCPP</strong> — popular with fiction writers; good for long-form storytelling</li>
+    </ul>
+    <p>Any of these work. Pick one and install it.</p>
+
+    <h2>Step 2: Download a model</h2>
+    <p>The runner gives you access to models. A model is the actual AI brain. For fiction writing, look for models described as good at "creative writing," "storytelling," or "roleplay."</p>
+    <p>Beginner-friendly small-to-medium models to start with:</p>
+    <ul>
+      <li><strong>Llama 3.2 3B</strong> — fast, runs on most computers, good for brainstorming</li>
+      <li><strong>Llama 3.1 8B</strong> — stronger writing, needs a bit more memory</li>
+      <li><strong>Mistral 7B</strong> — solid all-rounder for creative writing</li>
+    </ul>
+    <p>In Ollama, you would run something like:</p>
+    <pre><code>ollama run llama3.1:8b</code></pre>
+    <p>In LM Studio, you search for the model in the built-in library and click download.</p>
+
+    <h2>Step 3: Start a chat</h2>
+    <p>Open your runner's chat interface and send a message. Try this:</p>
+    <blockquote>I want to write a short science fiction story. Can you help me brainstorm a premise?</blockquote>
+    <p>If the model replies with ideas, you're set up. If you get an error, check that the model finished downloading and that your computer meets the memory requirements.</p>
+
+    <h2>Step 4: Save your work</h2>
+    <p>Local AI runners usually keep your chat history, but it is good practice to copy important output into your own writing app (Google Docs, Microsoft Word, Scrivener, Obsidian, or even a plain text file). Treat the AI as a helper, not your only copy of the story.</p>
+
+    <h2>Step 5: Your first writing session</h2>
+    <p>Once you can chat with the model, you are ready for the next sections of this guide:</p>
+    <ol>
+      <li><a href="brainstorming.html">Brainstorming</a> — find an idea and build a plot</li>
+      <li><a href="character-sheets.html">Character Sheets</a> — design your cast</li>
+      <li><a href="scene-drafting.html">Scene Drafting</a> — turn your outline into written scenes</li>
+      <li><a href="keeping-your-voice.html">Keeping Your Voice</a> — make sure the story sounds like you</li>
+    </ol>
+
+    <h2>Tips for beginners</h2>
+    <ul>
+      <li><strong>Start small.</strong> Write a short scene before you try a novel.</li>
+      <li><strong>Be specific in your requests.</strong> "Write a sad scene" gives bland results. "Write a scene where a nurse tells a patient's family there is nothing more medicine can do, and she feels helpless" gives something with texture.</li>
+      <li><strong>You are the editor.</strong> The AI suggests; you decide what stays.</li>
+      <li><strong>Keep your voice.</strong> Use the AI to draft, then rewrite in your own words.</li>
+    </ul>
+
+    <div class="credit">
+      Written by Dylan Asdale, registered nurse turned AI author and founder of Asdale Dynamics, LLC (Indiana, formed October 2026). Asdale Dynamics makes beginner-friendly AI education, books, and tools. Learn more at <a href="https://dylanasdale.github.io" target="_blank" rel="noopener">dylanasdale.github.io</a>.<br>
+      License: MIT. Copyright (c) 2026 Asdale Dynamics, LLC.
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">&copy; 2026 Asdale Dynamics, LLC. MIT License.</div>
+  </footer>
+</div>
+</body>
+</html>

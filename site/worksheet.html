@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Novel-Planning Worksheet — Writing Fiction with Local AI</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  @media screen {
+    nav a[href="worksheet.html"] { border-bottom-color: var(--accent); color: var(--accent); }
+  }
+  .worksheet { max-width: 740px; margin: 0 auto; }
+  .part { margin-bottom: 34px; page-break-inside: avoid; }
+  .part h2 { margin-top: 0; font-size: 1.25rem; border-bottom: 2px solid var(--fg); padding-bottom: 4px; }
+  .part p { margin: 6px 0 10px 0; font-size: 0.95rem; color: var(--muted); }
+  .field { margin: 10px 0; }
+  .label { font-weight: 700; display: block; margin-bottom: 4px; }
+  input[type=text], textarea { width: 100%; border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; font: inherit; }
+  textarea { min-height: 60px; resize: vertical; }
+  .line { border-bottom: 1px solid var(--fg); min-height: 24px; }
+  .char-card { border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; margin: 10px 0; background: #fbfbfb; }
+  .char-card h3 { margin: 0 0 8px 0; font-size: 1rem; }
+  .two-col { display: flex; gap: 14px; flex-wrap: wrap; }
+  .two-col > * { flex: 1 1 300px; }
+  ol, ul { margin: 6px 0 12px 0; padding-left: 22px; }
+  li { margin-bottom: 5px; }
+  .sig { margin-top: 30px; font-size: 0.9rem; color: var(--muted); text-align: center; }
+  @media print {
+    body { background: #fff; }
+    .site-header, nav, .credit, .site-footer, a { display: none !important; }
+    h1 { text-align: center; }
+    .part { page-break-inside: avoid; }
+    input[type=text], textarea { background: #fff !important; border: 1px solid #000 !important; }
+  }
+</style>
+</head>
+<body>
+<div class="wrapper">
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="site-title"><a href="index.html">Writing Fiction with Local AI</a></h1>
+      <p class="subtitle">A beginner-friendly manual for writing fiction with AI that runs on your own computer.</p>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="getting-started.html">Getting Started</a>
+        <a href="brainstorming.html">Brainstorming</a>
+        <a href="character-sheets.html">Character Sheets</a>
+        <a href="scene-drafting.html">Scene Drafting</a>
+        <a href="keeping-your-voice.html">Keeping Your Voice</a>
+        <a href="worksheet.html">Printable Worksheet</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="worksheet">
+      <h1>Novel-Planning Worksheet</h1>
+      <p class="lead">Print this worksheet and fill it out by hand, or type into it on your computer. It walks you through the basics of planning a novel with local AI.</p>
+      <p><strong>By Dylan Asdale, Asdale Dynamics, LLC.</strong> License: MIT. Copyright (c) 2026 Asdale Dynamics, LLC.</p>
+      <p>Press Ctrl+P (or Cmd+P) to print. Navigation and colors are hidden when printed.</p>
+
+      <div class="part">
+        <h2>Part 1: Your story in one sentence</h2>
+        <p>Write one sentence that captures your story. Include who the main character is, what they want, and what stands in their way.</p>
+        <p><em>Example: A skeptical ER nurse investigates a hospital AI that predicts patient deaths, even as her colleagues trust it more than their own judgment.</em></p>
+        <div class="field"><div class="label">Your sentence:</div><textarea rows="3"></textarea></div>
+      </div>
+
+      <div class="part">
+        <h2>Part 2: Genre and mood</h2>
+        <div class="field"><div class="label">Genre:</div><input type="text"></div>
+        <div class="field"><div class="label">Mood (pick 2–3):</div>
+          <span class="chip">cozy</span><span class="chip">dark</span><span class="chip">funny</span><span class="chip">hopeful</span><span class="chip">tense</span><span class="chip">romantic</span><span class="chip">mysterious</span><span class="chip">other: ______</span>
+        </div>
+        <div class="field"><div class="label">Where does it take place?</div><input type="text"></div>
+        <div class="field"><div class="label">When does it take place?</div><input type="text"></div>
+      </div>
+
+      <div class="part">
+        <h2>Part 3: Main characters</h2>
+        <p>Use one card per character. Copy this page if you need more.</p>
+
+        <div class="char-card">
+          <h3>Character 1</h3>
+          <div class="two-col">
+            <div class="field"><div class="label">Name:</div><input type="text"></div>
+            <div class="field"><div class="label">Age:</div><input type="text"></div>
+          </div>
+          <div class="field"><div class="label">Role:</div><input type="text"></div>
+          <div class="field"><div class="label">Wants:</div><input type="text"></div>
+          <div class="field"><div class="label">Fears:</div><input type="text"></div>
+          <div class="field"><div class="label">Strength:</div><input type="text"></div>
+          <div class="field"><div class="label">Flaw:</div><input type="text"></div>
+          <div class="field"><div class="label">How they speak:</div><input type="text"></div>
+          <div class="field"><div class="label">Key relationship:</div><input type="text"></div>
+        </div>
+
+        <div class="char-card">
+          <h3>Character 2</h3>
+          <div class="two-col">
+            <div class="field"><div class="label">Name:</div><input type="text"></div>
+            <div class="field"><div class="label">Age:</div><input type="text"></div>
+          </div>
+          <div class="field"><div class="label">Role:</div><input type="text"></div>
+          <div class="field"><div class="label">Wants:</div><input type="text"></div>
+          <div class="field"><div class="label">Fears:</div><input type="text"></div>
+          <div class="field"><div class="label">Strength:</div><input type="text"></div>
+          <div class="field"><div class="label">Flaw:</div><input type="text"></div>
+          <div class="field"><div class="label">How they speak:</div><input type="text"></div>
+          <div class="field"><div class="label">Key relationship:</div><input type="text"></div>
+        </div>
+
+        <div class="char-card">
+          <h3>Character 3</h3>
+          <div class="two-col">
+            <div class="field"><div class="label">Name:</div><input type="text"></div>
+            <div class="field"><div class="label">Age:</div><input type="text"></div>
+          </div>
+          <div class="field"><div class="label">Role:</div><input type="text"></div>
+          <div class="field"><div class="label">Wants:</div><input type="text"></div>
+          <div class="field"><div class="label">Fears:</div><input type="text"></div>
+          <div class="field"><div class="label">Strength:</div><input type="text"></div>
+          <div class="field"><div class="label">Flaw:</div><input type="text"></div>
+          <div class="field"><div class="label">How they speak:</div><input type="text"></div>
+          <div class="field"><div class="label">Key relationship:</div><input type="text"></div>
+        </div>
+      </div>
+
+      <div class="part">
+        <h2>Part 4: Six-scene outline</h2>
+        <p>Write one sentence per scene. Something should change by the end of each scene.</p>
+        <div class="field"><div class="label">1. Inciting incident — the problem appears:</div><textarea rows="2"></textarea></div>
+        <div class="field"><div class="label">2. Investigation — the hero looks for answers:</div><textarea rows="2"></textarea></div>
+        <div class="field"><div class="label">3. First setback — things get worse:</div><textarea rows="2"></textarea></div>
+        <div class="field"><div class="label">4. Discovery — a key clue or realization:</div><textarea rows="2"></textarea></div>
+        <div class="field"><div class="label">5. Confrontation — the hero faces the source of the problem:</div><textarea rows="2"></textarea></div>
+        <div class="field"><div class="label">6. Resolution — the problem is solved or accepted:</div><textarea rows="2"></textarea></div>
+      </div>
+
+      <div class="part">
+        <h2>Part 5: Twist (optional)</h2>
+        <p>Do you want a twist? What is it, and what clue will you plant earlier?</p>
+        <div class="field"><textarea rows="3"></textarea></div>
+      </div>
+
+      <div class="part">
+        <h2>Part 6: Worldbuilding rules (if needed)</h2>
+        <p>List 3–5 rules for your story world so you stay consistent.</p>
+        <div class="field"><div class="label">1:</div><input type="text"></div>
+        <div class="field"><div class="label">2:</div><input type="text"></div>
+        <div class="field"><div class="label">3:</div><input type="text"></div>
+        <div class="field"><div class="label">4:</div><input type="text"></div>
+        <div class="field"><div class="label">5:</div><input type="text"></div>
+      </div>
+
+      <div class="part">
+        <h2>Part 7: Voice notes</h2>
+        <p>What makes this story sound like you?</p>
+        <div class="field"><div class="label">Sentence length:</div><input type="text"></div>
+        <div class="field"><div class="label">Tone:</div><input type="text"></div>
+        <div class="field"><div class="label">What you notice:</div><input type="text"></div>
+        <div class="field"><div class="label">Words you like:</div><input type="text"></div>
+        <div class="field"><div class="label">Words you avoid:</div><input type="text"></div>
+      </div>
+
+      <div class="part">
+        <h2>Part 8: Your writing plan</h2>
+        <div class="field"><div class="label">How often will you write? (e.g., 300 words three times a week):</div><input type="text"></div>
+        <div class="field"><div class="label">Where will you save your drafts?:</div><input type="text"></div>
+        <div class="field"><div class="label">Which local AI model will you use?:</div><input type="text"></div>
+      </div>
+
+      <div class="part">
+        <h2>Part 9: First scene draft notes</h2>
+        <p>What happens in your first scene? Jot down notes here, then write the scene.</p>
+        <div class="field"><textarea rows="4"></textarea></div>
+      </div>
+
+      <div class="sig">
+        That is your plan. You do not have to follow it exactly — plans change as you write. The important thing is to start.<br><br>
+        Good luck with your story.<br>
+        — Dylan Asdale, Asdale Dynamics, LLC
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">&copy; 2026 Asdale Dynamics, LLC. MIT License.</div>
+  </footer>
+</div>
+</body>
+</html>
